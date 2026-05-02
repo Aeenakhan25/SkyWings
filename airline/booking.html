@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyWings Airlines | Book a Flight</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="footer.css">
+     <style>
+        .fare-info {
+            background-color: #f9f9f9;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            margin-top: 40px;
+        }
+
+        .fare-info h3 {
+            text-align: center;
+            color: #003366;
+            margin-bottom: 20px;
+        }
+
+        .fare-info table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .fare-info th,
+        .fare-info td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .fare-info th {
+            background-color: #003366;
+            color: #ffffff;
+        }
+
+        .fare-info tr:hover {
+            background-color: #f1f1f1;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="logo.png" alt="SkyWings Airlines">
+                <h1>SkyWings Airlines</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="flights.html">Flights</a></li>
+                    <li><a href="booking.html" class="active">Booking</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="booking-hero">
+        <div class="container">
+            <h2>Book Your Flight</h2>
+        </div>
+    </section>
+
+    <section class="booking-form">
+        <div class="container">
+            <form id="flightBookingForm">
+                <div id="error-message" style="color: #ff4d4d; margin-bottom: 15px; font-weight: 500; display: none;"></div>
+                <div class="form-group">
+                    <label for="passenger-name">Lead Passenger Name</label>
+                    <input type="text" id="passenger-name" placeholder="Enter Full Name" required>
+                </div>
+                <div class="form-group">
+                    <label for="trip-type">Trip Type</label>
+                    <select id="trip-type" required>
+                        <option value="">Select Trip Type</option>
+                        <option value="one-way">One Way</option>
+                        <option value="round-trip">Round Trip</option>
+                        <option value="multi-city">Multi City</option>
+                    </select>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="from">From</label>
+                        <input type="text" id="from" placeholder="City or Airport" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="to">To</label>
+                        <input type="text" id="to" placeholder="City or Airport" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="departure">Departure Date</label>
+                        <input type="date" id="departure" required>
+                    </div>
+                    <div class="form-group" id="return-date-group">
+                        <label for="return">Return Date</label>
+                        <input type="date" id="return">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="passengers">Passengers</label>
+                        <select id="passengers" required>
+                            <option value="1">1 Adult</option>
+                            <option value="2">2 Adults</option>
+                            <option value="3">3 Adults</option>
+                            <option value="4">4 Adults</option>
+                            <option value="family">Family (2 Adults + 2 Children)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="class">Class</label>
+                        <select id="class" required>
+                            <option value="economy">Economy</option>
+                            <option value="premium">Premium Economy</option>
+                            <option value="business">Business</option>
+                            <option value="first">First Class</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary"><i class="fas fa-search"></i> Search Flights</button>
+            </form>
+        </div>
+    </section>
+
+    <section class="available-flights" id="availableFlights" style="display: none;">
+        <div class="container">
+            <h3>Available Flights</h3>
+            <div class="flight-list" id="flightList">
+            </div>
+        </div>
+    </section>
+
+    <section class="fare-info" id="fareInfo" style="display: none;">
+        <div class="container">
+            <h3>Fares</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Flight</th>
+                        <th>Class</th>
+                        <th>Price</th>
+                    </tr>
+                </thead>
+                <tbody id="fareList">
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+  <footer>
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="flights.html">Flights</a></li>
+                    <li><a href="booking.html">Booking</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact Us</h4>
+                <p><i class="fas fa-map-marker-alt"></i> Islamabad Airport, Pakistan</p>
+                <p><i class="fas fa-phone"></i> +92 331 5443567</p>
+                <p><i class="fas fa-envelope"></i> info@skywings.com</p>
+            </div>
+            <div class="footer-newsletter">
+                <h4>Newsletter</h4>
+                <p>Get exclusive deals directly to your inbox.</p>
+                <form>
+                    <input type="email" placeholder="Your email">
+                    <button type="submit">Join</button>
+                </form>
+            </div>
+            <div class="footer-social">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="https://instagram.com"><img src="insta.png" alt="Instagram"></a>
+                    <a href="https://facebook.com"><img src="Free Facebook.png" alt="Facebook"></a>
+                    <a href="https://wa.me/18001234567"><img src="whatsapp.png" alt="WhatsApp"></a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <p>&copy; 2025 SkyWings Airlines. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+    <script src="auth.js"></script>
+    <script src="animations.js"></script>
+    <script src="booking.js"></script>
+</body>
+</html>

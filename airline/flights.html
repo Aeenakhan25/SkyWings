@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyWings Airlines | Flight Schedule</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="footer.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="logo.png" alt="SkyWings Airlines">
+                <h1>SkyWings Airlines</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="flights.html" class="active">Flights</a></li>
+                    <li><a href="booking.html">Booking</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="flights-hero">
+        <div class="container">
+            <h2>Flight Schedule</h2>
+            <p>Check our upcoming flights and schedules</p>
+        </div>
+        <div class="hero-circle circle-1"></div>
+        <div class="hero-circle circle-2"></div>
+        <div class="hero-circle circle-3"></div>
+        <div class="scroll-down">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <section class="flight-schedule">
+        <div class="container">
+            <div class="schedule-filter">
+                <form id="scheduleFilter">
+                    <div class="form-group">
+                        <label for="filter-date">Date</label>
+                        <input type="date" id="filter-date">
+                    </div>
+                    <div class="form-group">
+                        <label for="filter-origin">Origin</label>
+                        <select id="filter-origin">
+                            <option value="">All Origins</option>
+                            <option value="ISB">Islamabad (ISB)</option>
+                            <option value="LHE">Lahore (LHE)</option>
+                            <option value="KHI">Karachi (KHI)</option>
+                            <option value="PEW">Peshawar (PEW)</option>
+                            <option value="MUX">Multan (MUX)</option>
+                            <option value="UET">Quetta (UET)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="filter-destination">Destination</label>
+                        <select id="filter-destination">
+                            <option value="">All Destinations</option>
+                            <option value="LHR">London (LHR)</option>
+                            <option value="CDG">Paris (CDG)</option>
+                            <option value="HND">Tokyo (HND)</option>
+                            <option value="SYD">Sydney (SYD)</option>
+                            <option value="BHN">Bahrain (BHN)</option>
+                            <option value="SK">South Korea (SK)</option>
+                            <option value="GER">Germany (GER)</option>
+                            <option value="SA">Saudi Arabia (SA)</option>
+                            <option value="QTR">Qatar (QTR)</option>
+                            <option value="CAD">Canada (CAD)</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-secondary"><i class="fas fa-filter"></i> Filter</button>
+                </form>
+            </div>
+
+            <div class="schedule-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Flight No.</th>
+                            <th>Origin</th>
+                            <th>Destination</th>
+                            <th>Departure</th>
+                            <th>Arrival</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="flightTableBody">
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section class="popular-routes">
+        <div class="container">
+            <h3>Popular Routes</h3>
+            <div class="route-cards">
+                <div class="route-card scroll-reveal">
+                    <h4>Islamabad to London</h4>
+                    <p>Daily flights available</p>
+                    <p>From Rs. 80,000</p>
+                    <a href="booking.html" class="btn btn-primary"><i class="fas fa-search"></i> Book Now</a>
+                </div>
+                <div class="route-card scroll-reveal">
+                    <h4>Islamabad to Tokyo</h4>
+                    <p>3 flights per week</p>
+                    <p>From Rs. 70,000</p>
+                    <a href="booking.html" class="btn btn-primary"><i class="fas fa-search"></i> Book Now</a>
+                </div>
+                <div class="route-card scroll-reveal">
+                    <h4>Islamabad to Paris</h4>
+                    <p>Daily flights available</p>
+                    <p>From Rs. 100,000</p>
+                    <a href="booking.html" class="btn btn-primary"><i class="fas fa-search"></i> Book Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="travel-tips scroll-reveal" style="background-color: var(--light-color);">
+        <div class="container">
+            <h3 style="text-align: center; margin-bottom: var(--space-xl);">Travel Tips for Your Journey</h3>
+            <div class="tips-grid">
+                <div class="tip-card">
+                    <i class="fas fa-clock"></i>
+                    <h4>Early Booking</h4>
+                    <p>Book your flights at least 4-6 weeks in advance to get the best deals and preferred seating.</p>
+                </div>
+                <div class="tip-card">
+                    <i class="fas fa-suitcase"></i>
+                    <h4>Smart Packing</h4>
+                    <p>Keep essential items and a change of clothes in your carry-on in case of unexpected delays.</p>
+                </div>
+                <div class="tip-card">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h4>Online Check-in</h4>
+                    <p>Use our mobile app to check-in 24 hours before your flight to skip the long queues at the airport.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <footer>
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="flights.html">Flights</a></li>
+                    <li><a href="booking.html">Booking</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact Us</h4>
+                <p><i class="fas fa-map-marker-alt"></i> Islamabad Airport, Pakistan</p>
+                <p><i class="fas fa-phone"></i> +92 331 5443567</p>
+                <p><i class="fas fa-envelope"></i> info@skywings.com</p>
+            </div>
+            <div class="footer-newsletter">
+                <h4>Newsletter</h4>
+                <p>Get exclusive deals directly to your inbox.</p>
+                <form>
+                    <input type="email" placeholder="Your email">
+                    <button type="submit">Join</button>
+                </form>
+            </div>
+            <div class="footer-social">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="https://instagram.com"><img src="insta.png" alt="Instagram"></a>
+                    <a href="https://facebook.com"><img src="Free Facebook.png" alt="Facebook"></a>
+                    <a href="https://wa.me/18001234567"><img src="whatsapp.png" alt="WhatsApp"></a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <p>&copy; 2025 SkyWings Airlines. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+    <script src="auth.js"></script>
+    <script src="animations.js"></script>
+    <script src="flights.js"></script>
+</body>
+</html>
